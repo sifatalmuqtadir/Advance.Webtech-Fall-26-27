@@ -3,7 +3,7 @@ import "./registration.css";
 
 export default function RegistrationLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="reg-wrapper">
+    <div>
       <nav className="reg-nav">
         <span className="reg-logo">AIUB Course Registration</span>
         <Link href="/registration">Home</Link>

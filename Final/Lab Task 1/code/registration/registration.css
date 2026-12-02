@@ -1,36 +1,30 @@
-.reg-wrapper {
-  min-height: 100vh;
-  background: #f4f6f9;
-  color: #1f2937;
+body {
+  background-color: #f2f2f2;
+  color: #222222;
 }
 
+/* nav bar */
 .reg-nav {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  padding: 14px 30px;
-  background: #0b3d91;
+  background-color: #0b3d91;
+  padding: 15px 30px;
+}
+
+.reg-logo {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 40px;
 }
 
 .reg-nav a {
   color: white;
   text-decoration: none;
-  font-weight: 500;
+  margin-right: 20px;
 }
 
-.reg-nav a:hover {
-  text-decoration: underline;
-}
-
-.reg-logo {
-  color: white;
-  font-weight: bold;
-  font-size: 18px;
-  margin-right: auto;
-}
-
+/* page content */
 .reg-content {
-  max-width: 1050px;
+  width: 1000px;
   margin: 0 auto;
   padding: 25px;
 }
@@ -44,7 +38,7 @@
 .reg-content h2 {
   font-size: 20px;
   font-weight: bold;
-  margin: 18px 0 10px;
+  margin-bottom: 10px;
 }
 
 .reg-content p {
@@ -52,122 +46,99 @@
 }
 
 .box {
-  background: white;
-  border: 1px solid #d9dee5;
-  border-radius: 8px;
+  background-color: white;
+  border: 1px solid #cccccc;
   padding: 18px;
   margin-bottom: 18px;
 }
 
 .rules {
-  list-style: decimal;
+  list-style-type: decimal;
   padding-left: 22px;
 }
 
-.rules li {
-  margin-bottom: 4px;
-}
-
+/* buttons */
 .btn {
-  display: inline-block;
-  background: #0b3d91;
+  background-color: #0b3d91;
   color: white;
   border: none;
-  border-radius: 5px;
   padding: 6px 14px;
   cursor: pointer;
   text-decoration: none;
 }
 
-.btn:hover {
-  background: #082b66;
-}
-
 .btn-drop {
-  background: #c0392b;
+  background-color: #c0392b;
+  margin-left: 10px;
 }
 
-.btn-drop:hover {
-  background: #962d22;
-}
-
+/* course table */
 .course-table {
   width: 100%;
   border-collapse: collapse;
-  background: white;
+  background-color: white;
+  margin-bottom: 20px;
 }
 
 .course-table th,
 .course-table td {
-  border: 1px solid #d9dee5;
-  padding: 8px 10px;
+  border: 1px solid #cccccc;
+  padding: 8px;
   text-align: left;
 }
 
 .course-table th {
-  background: #e8edf5;
+  background-color: #e6e6e6;
 }
 
 .course-table a {
   color: #0b3d91;
-  font-weight: 600;
+  font-weight: bold;
 }
 
+/* seat status */
 .full {
-  color: white;
-  background: #c0392b;
-  padding: 2px 8px;
-  border-radius: 4px;
-  font-size: 13px;
+  color: red;
   font-weight: bold;
 }
 
 .seats-left {
-  color: #1e7e34;
+  color: green;
 }
 
+/* course detail */
 .eligible {
-  color: #1e7e34;
+  color: green;
   font-weight: bold;
 }
 
 .not-eligible {
-  color: #c0392b;
+  color: red;
   font-weight: bold;
 }
 
+/* message area */
 .msg {
-  padding: 10px 14px;
-  border-radius: 6px;
+  padding: 10px;
   margin-bottom: 15px;
-  font-weight: 500;
 }
 
-.msg.success {
-  background: #d4edda;
-  color: #155724;
-  border: 1px solid #b8dfc2;
+.success {
+  background-color: #d4edda;
+  color: green;
+  border: 1px solid green;
 }
 
-.msg.error {
-  background: #f8d7da;
-  color: #8a1c24;
-  border: 1px solid #f1b9be;
+.error {
+  background-color: #f8d7da;
+  color: red;
+  border: 1px solid red;
 }
 
-.register-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 20px;
-  align-items: start;
-}
-
+/* registered courses */
 .registered-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   padding: 8px 0;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #dddddd;
 }
 
 .total {
@@ -176,5 +147,5 @@
 }
 
 .empty {
-  color: #777;
+  color: gray;
 }
