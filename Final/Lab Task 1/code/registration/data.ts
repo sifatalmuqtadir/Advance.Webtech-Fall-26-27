@@ -8,8 +8,8 @@ export type Course = {
 
 // The logged-in student
 export const student = {
-  id: "23-50001-1",
-  name: "Rahim Ahmed",
+  id: "23-50146-1",
+  name: "Sifat Ahmed",
   // Courses the student has already PASSED
   completed: ["CSC 1102", "CSC 1203", "MAT 1102"],
 };
