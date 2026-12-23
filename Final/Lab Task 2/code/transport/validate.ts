@@ -1,4 +1,3 @@
-// all the form values of the transport pass form
 export type FormValues = {
   fullName: string;
   studentId: string;
@@ -12,7 +11,6 @@ export type FormValues = {
   terms: boolean;
 };
 
-// one error message for each field (empty = no error)
 export type Errors = {
   fullName?: string;
   studentId?: string;
@@ -33,23 +31,19 @@ export const FEE_PER_MONTH = 1500;
 export function validate(values: FormValues): Errors {
   const e: Errors = {};
 
-  // name: letters and spaces only, at least 3 characters
   const name = values.fullName.trim();
   if (name.length < 3 || !/^[A-Za-z ]+$/.test(name)) {
     e.fullName = "Enter your full name (letters only)";
   }
 
-  // id: 2 digits - 5 digits - 1 digit
   if (!/^\d{2}-\d{5}-\d$/.test(values.studentId.trim())) {
     e.studentId = "ID must look like 23-51234-1";
   }
 
-  // email must end with @student.aiub.edu
   if (!/^[^\s@]+@student\.aiub\.edu$/.test(values.email.trim().toLowerCase())) {
     e.email = "Use your AIUB student email";
   }
 
-  // mobile: 11 digits, starts with 013 to 019
   if (!/^01[3-9]\d{8}$/.test(values.mobile.trim())) {
     e.mobile = "Enter a valid BD mobile number";
   }
@@ -62,13 +56,11 @@ export function validate(values: FormValues): Errors {
     e.slot = "Choose a pickup slot";
   }
 
-  // months: whole number from 1 to 6
   const months = Number(values.months);
   if (values.months.trim() === "" || !Number.isInteger(months) || months < 1 || months > 6) {
     e.months = "Months must be 1 to 6";
   }
 
-  // password: 8+ characters, 1 uppercase, 1 digit
   const p = values.password;
   if (p.length < 8 || !/[A-Z]/.test(p) || !/[0-9]/.test(p)) {
     e.password = "Weak password";
@@ -85,7 +77,6 @@ export function validate(values: FormValues): Errors {
   return e;
 }
 
-// password strength for the meter: 1 point each for length, uppercase, digit
 export function getStrength(password: string): "weak" | "medium" | "strong" {
   let score = 0;
   if (password.length >= 8) score++;
